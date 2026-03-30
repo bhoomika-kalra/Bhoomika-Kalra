@@ -18,12 +18,25 @@ BCA Student | Aspiring Data Analyst | AI Enthusiast
 
 ## Skills
 
-* Data Analysis
-* Data Cleaning
-* Data Visualization
-* Analytical Thinking
-* Problem Solving
-* Data Interpretation
+**Data Analytics & Visualization:**
+
+* Data Analysis & Interpretation
+* Data Cleaning & Preprocessing
+* Data Visualization & Dashboard Design
+* Statistical Analysis & Reporting
+
+**Programming & Tools:**
+
+* Python (Data Handling & Automation)
+* SQL (Database Management & Queries)
+* Excel (Pivot Tables, Formulas, Charts)
+* Tableau (Interactive Dashboards)
+
+**AI & Generative AI:**
+
+* Understanding AI Concepts & Models
+* Working with Generative AI Tools
+* Applying AI to Real-World Data Problems
 
 ---
 
@@ -32,7 +45,7 @@ BCA Student | Aspiring Data Analyst | AI Enthusiast
 ![Excel](https://img.shields.io/badge/Excel-90FF15?style=for-the-badge\&logo=microsoft-excel)
 ![Tableau](https://img.shields.io/badge/Tableau-0019FF?style=for-the-badge\&logo=tableau)
 ![Python](https://img.shields.io/badge/Python-FFEF00?style=for-the-badge\&logo=python)
-![SQL](https://img.shields.io/badge/SQL-FF7300?style=for-the-badge\&logo=mysql)
+![SQL](https://img.shields.io/badge/SQL-f1f1f1?style=for-the-badge\&logo=mysql)
 
 ---
 
